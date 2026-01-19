@@ -1,0 +1,25 @@
+{
+  "name": "blockchain-voting",
+  "version": "1.0.0",
+  "description": "Blockchain voting system with MySQL integration",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile",
+    "clean": "npx hardhat clean",
+    "node": "npx hardhat node",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@openzeppelin/contracts": "^5.4.0",
+    "ethers": "^5.8.0",
+    "hardhat": "^2.26.3",
+    "chai": "^4.3.10"
+  },
+  "dependencies": {
+    "web3": "^1.10.0",
+    "mysql": "^2.18.1"
+  }
+}

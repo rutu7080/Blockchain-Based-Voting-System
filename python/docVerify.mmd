@@ -1,0 +1,35 @@
+flowchart TD
+    subgraph A["👨‍🎓 Student"]
+        A1[View]
+    end
+    
+    subgraph C["🏫 University"]
+        C1[View]
+        C2[Issue/Publish]
+    end
+    
+    subgraph E["🔍 Verifier"]
+        E1[Verify Document]
+        E2[Check Authenticity]
+    end
+    
+    subgraph B["🔐 DocVerify"]
+        B1[Document<br/>Processor]
+        B2[Sign with unique hash]
+        B3[Smart Contract]
+    end
+    
+    subgraph D["⛓️ Blockchain"]
+        D1[Add Hash<br/>to Blockchain]
+    end
+    
+    A --> B
+    C --> B
+    E --> B
+    B --> D
+    
+    style A fill:#e3f2fd
+    style B fill:#f3e5f5
+    style C fill:#e8f5e8
+    style E fill:#fff3e0
+    style D fill:#fff8e1
